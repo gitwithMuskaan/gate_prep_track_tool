@@ -1,16 +1,18 @@
 # GATE Tracker - Simple Topic Tracker
 
+Goal : while making this tool was to help my friend and at the same time hone my skills
+
 A simple and clean web application for tracking your progress through GATE DA (Data Science and AI) and GATE CS (Computer Science) examination topics.
 
 ## Features
 
-### 🎯 **Simple Topic Tracking**
+### **Simple Topic Tracking**
 - **Two Separate Trackers** - One for GATE DA and one for GATE CS
 - **Topic Completion** - Mark topics as completed with a simple click
 - **Progress Visualization** - See completion percentage for each subject and overall
 - **Clean Interface** - Minimal, focused design for easy tracking
 
-### 📚 **Comprehensive Topic Coverage**
+###  **Comprehensive Topic Coverage**
 
 **GATE DA (Data Science & AI) - 69 Topics:**
 - **Mathematics** (12 topics) - Linear Algebra, Calculus, Probability, Statistics
@@ -129,7 +131,7 @@ Gate_Tracker_Extension/
 
 ## Features Overview
 
-### ✅ **What's Included**
+### **What's Included**
 - Separate trackers for GATE DA and GATE CS
 - Complete topic lists based on official syllabi
 - Simple topic completion tracking
@@ -138,7 +140,7 @@ Gate_Tracker_Extension/
 - Local data storage
 - Responsive design
 
-### ❌ **What's Not Included** (Simplified)
+###  **What's Not Included** (Simplified)
 - Study session timers
 - Goal setting
 - Analytics dashboard
